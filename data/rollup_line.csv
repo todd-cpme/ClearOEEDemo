@@ -1,22 +1,22 @@
 factory,line,pass,fail,yield_pct,oee_pct,state,reason,duration_min
-Assembly,ASM01,7946,254,96.9,58.43,Running,,0
-Assembly,ASM02,8184,329,96.14,54.56,Running,,0
-Assembly,ASM05,8664,261,97.08,54.15,Down,Scheduled Downtime,20
-Molding,MLD03,7872,175,97.83,56.23,Running,,0
-Molding,MLD04,8591,89,98.97,65.08,Running,,0
-Molding,MLD05,6386,328,95.11,44.04,Down,Jam,14
-Molding,MLD06,6357,263,96.03,47.09,Running,,0
-Molding,MLD07,6865,211,97.02,52.81,Running,,0
-Coating,COT01,3932,133,96.73,40.95,Down,Scheduled Downtime,80
-Coating,COT02,9886,255,97.49,61.79,Running,,0
-Coating,COT03,6771,183,97.37,45.14,Running,,0
-Packaging,PKG04,6631,379,94.59,44.21,Down,Change Over - Line clearance,52
-Packaging,PKG05,2257,317,87.68,28.93,Running,,0
-Packaging,PKG06,6829,569,92.31,55.08,Running,,0
-Packaging,PKG07,4009,407,90.78,33.4,Running,,0
-Packaging,PKG08,7734,914,89.43,48.33,Running,,0
-Kitting,KIT03,7882,85,98.93,52.54,Running,,0
-Kitting,KIT04,7291,89,98.79,44.19,Running,,0
-Kitting,KIT05,7300,161,97.84,50.34,Running,,0
-Kitting,KIT07,10094,100,99.02,67.29,Running,,0
-Kitting,KIT08,8834,159,98.23,57.0,Running,,0
+Assembly,ASM01,11798,419,96.57,43.38,Down,Scheduled Downtime,77
+Assembly,ASM02,20642,846,96.06,57.34,Running,,0
+Assembly,ASM05,15823,448,97.25,54.95,Running,,0
+Molding,MLD03,17271,434,97.55,51.4,Running,,0
+Molding,MLD04,22120,208,99.07,60.94,Running,,0
+Molding,MLD05,14058,780,94.74,44.07,Running,,0
+Molding,MLD06,15036,700,95.55,46.41,Down,Quality Hold,20
+Molding,MLD07,13923,588,95.95,44.62,Down,Quality Hold,11
+Coating,COT01,12499,393,96.95,47.34,Running,,0
+Coating,COT02,23430,563,97.65,61.02,Running,,0
+Coating,COT03,17377,514,97.13,48.27,Down,Starved - Upstream,0
+Packaging,PKG04,16844,1146,93.63,46.79,Down,Change Over - Line clearance,29
+Packaging,PKG05,8066,1205,87.0,31.03,Running,,0
+Packaging,PKG06,19372,1868,91.21,56.81,Running,,0
+Packaging,PKG07,6719,688,90.71,27.99,Running,,0
+Packaging,PKG08,19055,2146,89.88,49.62,Running,,0
+Kitting,KIT03,19878,205,98.98,55.22,Down,Scheduled Downtime,17
+Kitting,KIT04,20429,283,98.63,56.27,Down,Change Over - Line clearance,29
+Kitting,KIT05,14498,280,98.11,49.99,Down,Jam,13
+Kitting,KIT07,21444,320,98.53,59.56,Running,,0
+Kitting,KIT08,17711,304,98.31,47.61,Down,Change Over - Line clearance,32
