@@ -1,22 +1,22 @@
 factory,line,pass,fail,yield_pct,oee_pct,state,reason,duration_min
-Assembly,ASM01,22705,740,96.84,66.78,Running,,0
-Assembly,ASM02,17451,873,95.24,58.17,Running,,0
-Assembly,ASM05,17950,384,97.91,62.33,Down,Scheduled Downtime,47
-Molding,MLD03,14938,361,97.64,59.28,Running,,0
-Molding,MLD04,21956,245,98.9,66.54,Running,,0
-Molding,MLD05,11810,647,94.81,45.25,Down,Change Over - Line clearance,2
-Molding,MLD06,9727,505,95.06,45.04,Down,Quality Hold,5
-Molding,MLD07,7493,306,96.08,48.04,Down,Scheduled Downtime,122
-Coating,COT01,9069,290,96.9,41.99,Down,Scheduled Downtime,52
-Coating,COT02,19400,518,97.4,60.62,Running,,0
-Coating,COT03,14873,390,97.44,49.58,Running,,0
-Packaging,PKG04,14040,781,94.73,46.8,Down,No Operator,1
-Packaging,PKG05,10217,1494,87.24,39.29,Down,Change Over - Line clearance,16
-Packaging,PKG06,12212,1003,92.41,39.39,Down,Starved - Upstream,9
-Packaging,PKG07,8172,948,89.61,34.05,Running,,0
-Packaging,PKG08,8970,1014,89.84,35.04,Down,Quality Hold,8
-Kitting,KIT03,18480,277,98.52,61.6,Running,,0
-Kitting,KIT04,15532,448,97.2,58.84,Down,Blocked - Downstream,4
-Kitting,KIT05,15073,332,97.84,51.97,Running,,0
-Kitting,KIT07,18605,114,99.39,62.02,Running,,0
-Kitting,KIT08,10366,183,98.27,41.8,Down,Scheduled Downtime,187
+Assembly,ASM01,33143,1032,96.98,64.99,Running,,0
+Assembly,ASM02,24771,1186,95.43,55.04,Running,,0
+Assembly,ASM05,25227,526,97.96,56.31,Running,,0
+Molding,MLD03,18956,468,97.59,56.42,Down,Scheduled Downtime,66
+Molding,MLD04,30481,331,98.93,65.97,Down,Jam,7
+Molding,MLD05,17896,1020,94.61,44.08,Running,,0
+Molding,MLD06,15277,766,95.23,43.53,Running,,0
+Molding,MLD07,10562,445,95.96,40.63,Down,Change Over - Line clearance,50
+Coating,COT01,15670,462,97.14,46.64,Running,,0
+Coating,COT02,25608,737,97.2,57.16,Down,Scheduled Downtime,54
+Coating,COT03,23273,598,97.49,51.72,Running,,0
+Packaging,PKG04,18685,1019,94.83,44.49,Running,,0
+Packaging,PKG05,14465,2111,87.26,37.09,Running,,0
+Packaging,PKG06,21932,1827,92.31,47.17,Running,,0
+Packaging,PKG07,12016,1373,89.75,33.38,Running,,0
+Packaging,PKG08,17046,1958,89.7,40.98,Running,,0
+Kitting,KIT03,27187,405,98.53,60.42,Down,Quality Hold,7
+Kitting,KIT04,25309,632,97.56,59.0,Down,Change Over - Line clearance,25
+Kitting,KIT05,21020,509,97.64,48.32,Running,,0
+Kitting,KIT07,28146,225,99.21,62.55,Running,,0
+Kitting,KIT08,19580,281,98.59,48.59,Running,,0
