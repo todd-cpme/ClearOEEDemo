@@ -1,22 +1,22 @@
 factory,line,pass,fail,yield_pct,oee_pct,state,reason,duration_min
-Assembly,ASM01,35019,1095,96.97,64.37,Down,Outside production hours,1787
-Assembly,ASM02,25789,1223,95.47,53.72,Down,Outside production hours,1787
-Assembly,ASM05,27342,588,97.89,56.96,Down,Outside production hours,1787
-Molding,MLD03,19434,486,97.56,53.39,Down,Outside production hours,1787
-Molding,MLD04,32476,366,98.89,65.61,Down,Outside production hours,1787
-Molding,MLD05,19229,1113,94.53,44.2,Down,Outside production hours,1787
-Molding,MLD06,16340,831,95.16,43.23,Down,Outside production hours,1787
-Molding,MLD07,11301,467,96.03,39.52,Down,Outside production hours,1787
-Coating,COT01,16268,486,97.1,45.19,Down,Outside production hours,1787
-Coating,COT02,25608,737,97.2,57.16,Down,Outside production hours,1787
-Coating,COT03,24163,629,97.46,50.34,Down,Outside production hours,1787
-Packaging,PKG04,20657,1155,94.7,45.9,Down,Outside production hours,1787
-Packaging,PKG05,15250,2230,87.24,36.66,Down,Outside production hours,1787
-Packaging,PKG06,23600,1954,92.35,47.58,Down,Outside production hours,1787
-Packaging,PKG07,12948,1482,89.73,33.72,Down,Outside production hours,1787
-Packaging,PKG08,18669,2136,89.73,41.67,Down,Outside production hours,1787
-Kitting,KIT03,29078,425,98.56,60.58,Down,Outside production hours,1787
-Kitting,KIT04,26519,653,97.6,57.4,Down,Outside production hours,1787
-Kitting,KIT05,22289,550,97.59,48.03,Down,Outside production hours,1787
-Kitting,KIT07,29525,236,99.21,61.51,Down,Outside production hours,1787
-Kitting,KIT08,21458,329,98.49,49.44,Down,Outside production hours,1787
+Assembly,ASM01,11664,320,97.33,57.18,Down,Jam,13
+Assembly,ASM02,10470,389,96.42,58.16,Down,No Operator,16
+Assembly,ASM05,10560,304,97.2,55.0,Down,Jam,5
+Molding,MLD03,8888,223,97.55,52.91,Running,,0
+Molding,MLD04,10438,163,98.46,52.72,Running,,0
+Molding,MLD05,6408,408,94.01,36.82,Running,,0
+Molding,MLD06,7411,369,95.26,45.75,Running,,0
+Molding,MLD07,7369,272,96.44,47.24,Running,,0
+Coating,COT01,4949,170,96.68,41.24,Down,Change Over - Line clearance,19
+Coating,COT02,9291,294,96.93,48.39,Running,,0
+Coating,COT03,8144,224,97.32,45.26,Running,,0
+Packaging,PKG04,7981,442,94.75,44.34,Running,,0
+Packaging,PKG05,3954,564,87.52,30.42,Down,Scheduled Downtime,8
+Packaging,PKG06,8883,786,91.87,47.76,Running,,0
+Packaging,PKG07,5066,545,90.29,35.18,Down,Blocked - Downstream,8
+Packaging,PKG08,6984,738,90.44,54.56,Running,,0
+Kitting,KIT03,10728,124,98.86,59.6,Running,,0
+Kitting,KIT04,12510,158,98.75,63.18,Running,,0
+Kitting,KIT05,6017,174,97.19,34.59,Running,,0
+Kitting,KIT07,10559,98,99.08,58.66,Running,,0
+Kitting,KIT08,7110,80,98.89,38.23,Down,Quality Hold,38
