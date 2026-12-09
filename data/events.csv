@@ -1,14 +1,4 @@
 ts,factory,line,level,src,message
-2026-12-05T18:55:05Z,Coating,COT01,info,PLC,Recipe SKU-2044 downloaded to PLC - parameters verified
-2026-12-05T18:56:06Z,Kitting,KIT05,info,MES,Hourly production: pass=2989 fail=177 yield=96.7%
-2026-12-05T18:56:58Z,Kitting,KIT05,error,PLC,E001 E-STOP PRESSED - operator station 2 - safety circuit open
-2026-12-05T18:59:20Z,Kitting,KIT05,info,HMI,E-stop reset - safety circuit closed
-2026-12-05T19:01:41Z,Kitting,KIT05,info,PLC,Safety reset complete - master reset - line restart
-2026-12-05T19:02:44Z,Assembly,ASM05,info,MES,Hourly production: pass=3103 fail=203 yield=91.6%
-2026-12-05T19:04:26Z,Packaging,PKG05,info,MES,Operator M.Chen signed in at station 1
-2026-12-05T19:04:27Z,Assembly,ASM05,warn,PLC,Discharge back-pressure rising - downstream accumulation at 90%
-2026-12-05T19:04:45Z,Kitting,KIT07,info,PLC,Recipe SKU-2044 downloaded to PLC - parameters verified
-2026-12-05T19:05:28Z,Molding,MLD07,info,MES,PM work order WO-44300 scheduled - line will stop at end of current lot
 2026-12-05T19:08:10Z,Coating,COT01,info,PLC,Master reset - line restart
 2026-12-05T19:09:19Z,Assembly,ASM05,error,PLC,"E311 BLOCKED - discharge full, line paused"
 2026-12-05T19:09:39Z,Coating,COT01,warn,VIS,Vision reject burst: 8 consecutive rejects - self-cleared
@@ -34,7 +24,7 @@ ts,factory,line,level,src,message
 2026-12-05T19:28:56Z,Packaging,PKG06,info,PLC,Master reset - line restart
 2026-12-05T19:29:34Z,Molding,MLD04,error,PLC,E001 E-STOP PRESSED - operator station 2 - safety circuit open
 2026-12-05T19:29:57Z,Kitting,KIT05,info,MES,Hourly production: pass=1625 fail=256 yield=91.8%
-2026-12-05T19:30:44Z,Molding,MLD07,info,MES,Scheduled downtime started - PM work order WO-41586
+2026-12-05T19:30:44Z,Molding,MLD07,info,MES,Scheduled downtime started - PM work order WO-44300
 2026-12-05T19:30:44Z,Molding,MLD07,warn,PLC,LOTO applied - energy isolation verified
 2026-12-05T19:31:26Z,Packaging,PKG06,info,PLC,Ramp to rate complete (3100 uph)
 2026-12-05T19:31:33Z,Kitting,KIT04,info,MES,Hourly production: pass=1545 fail=118 yield=89.1%
@@ -4566,5 +4556,27 @@ ts,factory,line,level,src,message
 2026-12-09T18:50:37Z,Kitting,KIT08,error,PLC,E201 INFEED JAM - line stopped by PLC interlock
 2026-12-09T18:50:49Z,Kitting,KIT07,info,PLC,Downstream cleared - auto restart
 2026-12-09T18:51:13Z,Assembly,ASM01,error,PLC,"E311 BLOCKED - discharge full, line paused"
+2026-12-09T18:52:22Z,Molding,MLD05,warn,PLC,Infeed conveyor low - upstream supply degraded
 2026-12-09T18:52:31Z,Coating,COT01,info,MES,Line clearance checklist item complete: reject bin verified empty
 2026-12-09T18:53:41Z,Kitting,KIT08,info,HMI,Alarm E201 acknowledged by operator
+2026-12-09T18:54:01Z,Packaging,PKG08,info,MES,Recipe change queued: SKU-2044 -> SKU-1042
+2026-12-09T18:55:22Z,Packaging,PKG06,info,PLC,Downstream cleared - auto restart
+2026-12-09T18:55:31Z,Molding,MLD05,error,PLC,E310 STARVED - no product at infeed photo-eye for 60s
+2026-12-09T18:56:18Z,Coating,COT03,info,MES,Hourly production: pass=1740 fail=221 yield=93.7%
+2026-12-09T18:56:32Z,Assembly,ASM01,info,PLC,Downstream cleared - auto restart
+2026-12-09T18:57:02Z,Assembly,ASM02,warn,PLC,Discharge back-pressure rising - downstream accumulation at 90%
+2026-12-09T18:57:55Z,Molding,MLD05,info,HMI,Alarm E310 acknowledged by operator
+2026-12-09T18:59:10Z,Kitting,KIT04,warn,PLC,Infeed backlog high - accumulation table at 85%
+2026-12-09T18:59:26Z,Assembly,ASM02,error,PLC,"E311 BLOCKED - discharge full, line paused"
+2026-12-09T19:01:00Z,Molding,MLD04,warn,PLC,Infeed backlog high - accumulation table at 85%
+2026-12-09T19:01:26Z,Molding,MLD04,warn,PLC,Torque limit warning - infeed screw drive
+2026-12-09T19:01:54Z,Kitting,KIT04,warn,PLC,Torque limit warning - infeed screw drive
+2026-12-09T19:02:10Z,Coating,COT01,info,PLC,Recipe SKU-1179 downloaded to PLC - parameters verified
+2026-12-09T19:02:28Z,Molding,MLD04,error,PLC,E201 INFEED JAM - line stopped by PLC interlock
+2026-12-09T19:02:44Z,Kitting,KIT04,error,PLC,E201 INFEED JAM - line stopped by PLC interlock
+2026-12-09T19:03:15Z,Molding,MLD06,warn,PLC,Discharge back-pressure rising - downstream accumulation at 90%
+2026-12-09T19:04:41Z,Packaging,PKG08,info,MES,Change over started - line clearance in progress
+2026-12-09T19:04:41Z,Packaging,PKG08,info,PLC,Guard door opened - operator station 1
+2026-12-09T19:04:59Z,Kitting,KIT04,info,HMI,Alarm E201 acknowledged by operator
+2026-12-09T19:05:03Z,Molding,MLD06,error,PLC,"E311 BLOCKED - discharge full, line paused"
+2026-12-09T19:05:47Z,Molding,MLD04,info,HMI,Alarm E201 acknowledged by operator
