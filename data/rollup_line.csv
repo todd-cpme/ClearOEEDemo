@@ -1,22 +1,22 @@
 factory,line,pass,fail,yield_pct,oee_pct,state,reason,duration_min
-Assembly,ASM01,30849,1077,96.63,60.49,Down,Outside production hours,68
-Assembly,ASM02,18078,774,95.89,60.25,Down,Outside production hours,68
-Assembly,ASM05,32562,1036,96.92,63.6,Down,Outside production hours,68
-Molding,MLD03,20565,618,97.08,48.97,Down,Outside production hours,68
-Molding,MLD04,28379,364,98.73,53.75,Down,Outside production hours,68
-Molding,MLD05,16484,933,94.64,35.53,Down,Outside production hours,68
-Molding,MLD06,20382,1176,94.54,47.19,Down,Outside production hours,68
-Molding,MLD07,15638,487,96.98,42.96,Down,Outside production hours,68
-Coating,COT01,19075,592,96.99,49.68,Down,Outside production hours,68
-Coating,COT02,21650,589,97.35,48.33,Down,Outside production hours,68
-Coating,COT03,17940,382,97.92,46.01,Down,Outside production hours,68
-Packaging,PKG04,18085,1034,94.59,46.37,Down,Outside production hours,68
-Packaging,PKG05,11460,1740,86.82,27.55,Down,Outside production hours,68
-Packaging,PKG06,26098,2183,92.28,56.12,Down,Outside production hours,68
-Packaging,PKG07,8122,853,90.5,30.76,Down,Outside production hours,68
-Packaging,PKG08,24394,2685,90.08,47.64,Down,Outside production hours,68
-Kitting,KIT03,24877,408,98.39,55.28,Down,Outside production hours,68
-Kitting,KIT04,36192,476,98.7,68.54,Down,Outside production hours,68
-Kitting,KIT05,21714,505,97.73,53.48,Down,Outside production hours,68
-Kitting,KIT07,28431,142,99.5,59.23,Down,Outside production hours,68
-Kitting,KIT08,24524,450,98.2,49.44,Down,Outside production hours,68
+Assembly,ASM01,16298,447,97.33,68.48,Down,Blocked - Downstream,3
+Assembly,ASM02,10228,363,96.57,56.82,Running,,0
+Assembly,ASM05,11566,275,97.68,60.25,Running,,0
+Molding,MLD03,5487,129,97.7,32.66,Running,,0
+Molding,MLD04,5715,28,99.51,34.63,Running,,0
+Molding,MLD05,8143,488,94.35,46.79,Running,,0
+Molding,MLD06,8386,429,95.13,44.37,Running,,0
+Molding,MLD07,5599,216,96.29,43.08,Down,Scheduled Downtime,123
+Coating,COT01,7479,264,96.59,44.52,Down,Change Over - Line clearance,17
+Coating,COT02,12919,326,97.54,57.68,Running,,0
+Coating,COT03,11339,218,98.11,54.0,Running,,0
+Packaging,PKG04,8222,466,94.64,39.15,Down,Scheduled Downtime,50
+Packaging,PKG05,5897,888,86.91,37.8,Running,,0
+Packaging,PKG06,11947,1089,91.65,55.06,Down,Blocked - Downstream,10
+Packaging,PKG07,4276,427,90.92,25.45,Running,,0
+Packaging,PKG08,11585,1310,89.84,51.72,Running,,0
+Kitting,KIT03,13344,150,98.89,63.54,Running,,0
+Kitting,KIT04,13782,211,98.49,69.6,Running,,0
+Kitting,KIT05,10261,229,97.82,50.55,Running,,0
+Kitting,KIT07,13107,115,99.13,62.41,Running,,0
+Kitting,KIT08,11231,207,98.19,51.76,Down,Jam,3
