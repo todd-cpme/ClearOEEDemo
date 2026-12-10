@@ -1,22 +1,22 @@
 factory,line,pass,fail,yield_pct,oee_pct,state,reason,duration_min
-Assembly,ASM01,33323,1016,97.04,65.34,Down,Outside production hours,242
-Assembly,ASM02,24773,891,96.53,55.05,Down,Outside production hours,242
-Assembly,ASM05,27291,656,97.65,56.86,Down,Outside production hours,242
-Molding,MLD03,20348,537,97.43,48.45,Down,Outside production hours,242
-Molding,MLD04,22742,216,99.06,49.22,Down,Outside production hours,242
-Molding,MLD05,19029,1177,94.17,46.87,Down,Outside production hours,242
-Molding,MLD06,20021,1039,95.07,46.35,Down,Outside production hours,242
-Molding,MLD07,12632,489,96.27,40.49,Down,Outside production hours,242
-Coating,COT01,17963,584,96.85,46.78,Down,Outside production hours,242
-Coating,COT02,25549,659,97.49,57.03,Down,Outside production hours,242
-Coating,COT03,22805,474,97.96,50.68,Down,Outside production hours,242
-Packaging,PKG04,18565,1087,94.47,41.25,Down,Outside production hours,242
-Packaging,PKG05,10142,1559,86.68,30.01,Down,Outside production hours,242
-Packaging,PKG06,29059,2601,91.78,58.59,Down,Outside production hours,242
-Packaging,PKG07,10541,1047,90.96,29.28,Down,Outside production hours,242
-Packaging,PKG08,24713,2758,89.96,48.27,Down,Outside production hours,242
-Kitting,KIT03,27645,465,98.35,61.44,Down,Outside production hours,242
-Kitting,KIT04,30603,432,98.61,61.82,Down,Outside production hours,242
-Kitting,KIT05,24660,519,97.94,53.15,Down,Outside production hours,242
-Kitting,KIT07,25850,221,99.15,53.85,Down,Outside production hours,242
-Kitting,KIT08,25557,466,98.21,51.53,Down,Outside production hours,242
+Assembly,ASM01,19332,599,96.99,63.18,Running,,0
+Assembly,ASM02,14874,544,96.47,55.09,Running,,0
+Assembly,ASM05,14740,298,98.02,57.58,Running,,0
+Molding,MLD03,11810,469,96.18,46.87,Running,,0
+Molding,MLD04,19210,205,98.94,64.68,Running,,0
+Molding,MLD05,13309,752,94.65,50.99,Running,,0
+Molding,MLD06,10894,556,95.14,44.83,Running,,0
+Molding,MLD07,11424,392,96.68,48.81,Running,,0
+Coating,COT01,10572,451,95.91,48.94,Running,,0
+Coating,COT02,15224,441,97.18,52.86,Down,Scheduled Downtime,5
+Coating,COT03,14090,321,97.77,52.18,Down,Scheduled Downtime,5
+Packaging,PKG04,12525,720,94.56,46.39,Down,Starved - Upstream,8
+Packaging,PKG05,7555,1121,87.08,32.29,Down,Scheduled Downtime,3
+Packaging,PKG06,16377,1444,91.9,58.7,Running,,0
+Packaging,PKG07,6843,797,89.57,31.68,Running,,0
+Packaging,PKG08,11986,1487,88.96,46.81,Running,,0
+Kitting,KIT03,11516,135,98.84,54.84,Running,,0
+Kitting,KIT04,12338,129,98.97,62.31,Down,Scheduled Downtime,140
+Kitting,KIT05,14462,287,98.05,55.4,Running,,0
+Kitting,KIT07,14919,268,98.24,62.16,Running,,0
+Kitting,KIT08,10507,200,98.13,42.37,Running,,0
