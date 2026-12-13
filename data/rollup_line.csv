@@ -1,22 +1,22 @@
 factory,line,pass,fail,yield_pct,oee_pct,state,reason,duration_min
-Assembly,ASM01,19688,584,97.12,64.34,Running,,0
-Assembly,ASM02,13847,518,96.39,57.7,Running,,0
-Assembly,ASM05,12270,366,97.1,47.93,Running,,0
-Molding,MLD03,13406,335,97.56,53.2,Running,,0
-Molding,MLD04,13077,208,98.43,56.61,Down,Scheduled Downtime,123
-Molding,MLD05,10612,563,94.96,40.66,Running,,0
-Molding,MLD06,9108,426,95.53,42.16,Running,,0
-Molding,MLD07,7201,235,96.84,39.57,Running,,0
-Coating,COT01,10727,335,96.97,49.66,Down,Scheduled Downtime,5
-Coating,COT02,16283,439,97.37,56.54,Down,Quality Hold,30
-Coating,COT03,13675,327,97.66,50.65,Down,Quality Hold,3
-Packaging,PKG04,12969,716,94.77,48.04,Running,,0
-Packaging,PKG05,7494,1115,87.05,32.02,Down,Change Over - Line clearance,25
-Packaging,PKG06,16286,1371,92.24,58.37,Running,,0
-Packaging,PKG07,7676,829,90.25,35.54,Down,Blocked - Downstream,6
-Packaging,PKG08,13298,1635,89.05,46.17,Down,Change Over - Line clearance,39
-Kitting,KIT03,13833,189,98.65,57.64,Down,Change Over - Line clearance,52
-Kitting,KIT04,16068,182,98.88,54.1,Down,Blocked - Downstream,5
-Kitting,KIT05,13670,324,97.68,52.37,Running,,0
-Kitting,KIT07,14200,110,99.23,59.17,Running,,0
-Kitting,KIT08,11408,176,98.48,40.89,Down,Change Over - Line clearance,46
+Assembly,ASM01,26618,780,97.15,60.22,Running,,0
+Assembly,ASM02,19878,765,96.29,55.22,Running,,0
+Assembly,ASM05,17293,513,97.12,45.03,Down,Change Over - Line clearance,19
+Molding,MLD03,17595,434,97.59,48.34,Running,,0
+Molding,MLD04,18592,289,98.47,56.34,Down,Jam,8
+Molding,MLD05,15400,816,94.97,40.85,Running,,0
+Molding,MLD06,14936,725,95.37,46.09,Running,,0
+Molding,MLD07,13187,501,96.34,46.11,Running,,0
+Coating,COT01,12911,383,97.12,48.91,Running,,0
+Coating,COT02,23045,616,97.4,55.4,Running,,0
+Coating,COT03,20171,498,97.59,51.72,Running,,0
+Packaging,PKG04,16158,895,94.75,48.96,Down,Scheduled Downtime,98
+Packaging,PKG05,10309,1524,87.12,30.5,Down,Change Over - Line clearance,21
+Packaging,PKG06,21382,1802,92.23,57.48,Down,Scheduled Downtime,69
+Packaging,PKG07,10962,1167,90.38,35.13,Running,,0
+Packaging,PKG08,20704,2426,89.51,49.77,Running,,0
+Kitting,KIT03,21781,294,98.67,60.51,Running,,0
+Kitting,KIT04,19821,257,98.72,54.6,Down,Scheduled Downtime,135
+Kitting,KIT05,18420,444,97.65,48.85,Down,Jam,11
+Kitting,KIT07,22527,172,99.24,62.58,Running,,0
+Kitting,KIT08,17428,222,98.74,43.25,Running,,0
