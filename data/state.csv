@@ -443,6 +443,8 @@ ts,factory,line,state,reason,duration_min
 2026-12-27T03:20:14Z,Assembly,ASM01,Down,Blocked - Downstream,11.0
 2026-12-27T03:31:13Z,Assembly,ASM01,Running,,0
 2026-12-27T04:00:00Z,Assembly,ASM01,Down,Outside production hours,0
+2026-12-28T12:37:56Z,Assembly,ASM01,Down,Jam,12.6
+2026-12-28T12:50:30Z,Assembly,ASM01,Running,,0
 2026-12-07T13:15:52Z,Assembly,ASM02,Down,Jam,5.6
 2026-12-07T13:21:28Z,Assembly,ASM02,Running,,0
 2026-12-07T13:54:34Z,Assembly,ASM02,Down,Starved - Upstream,13.9
@@ -878,6 +880,7 @@ ts,factory,line,state,reason,duration_min
 2026-12-27T03:02:44Z,Assembly,ASM02,Down,E-Stop,7.6
 2026-12-27T03:10:21Z,Assembly,ASM02,Running,,0
 2026-12-27T04:00:00Z,Assembly,ASM02,Down,Outside production hours,0
+2026-12-28T12:42:40Z,Assembly,ASM02,Running,,0
 2026-12-07T12:37:58Z,Assembly,ASM05,Running,,0
 2026-12-07T13:09:36Z,Assembly,ASM05,Down,Blocked - Downstream,7.7
 2026-12-07T13:17:20Z,Assembly,ASM05,Running,,0
@@ -1296,7 +1299,9 @@ ts,factory,line,state,reason,duration_min
 2026-12-27T02:30:27Z,Assembly,ASM05,Down,Starved - Upstream,12.3
 2026-12-27T02:42:42Z,Assembly,ASM05,Running,,0
 2026-12-27T04:00:00Z,Assembly,ASM05,Down,Outside production hours,0
-2026-12-07T12:07:03Z,Molding,MLD03,Running,,0
+2026-12-28T12:12:03Z,Assembly,ASM05,Running,,0
+2026-12-28T12:46:48Z,Assembly,ASM05,Down,Blocked - Downstream,6.2
+2026-12-28T12:52:58Z,Assembly,ASM05,Running,,0
 2026-12-07T12:55:08Z,Molding,MLD03,Down,Blocked - Downstream,9.7
 2026-12-07T13:04:52Z,Molding,MLD03,Running,,0
 2026-12-07T14:24:06Z,Molding,MLD03,Down,Quality Hold,40.3
@@ -1729,6 +1734,8 @@ ts,factory,line,state,reason,duration_min
 2026-12-27T03:08:35Z,Molding,MLD03,Down,No Operator,28.4
 2026-12-27T03:36:59Z,Molding,MLD03,Running,,0
 2026-12-27T04:00:00Z,Molding,MLD03,Down,Outside production hours,0
+2026-12-28T12:39:05Z,Molding,MLD03,Down,Jam,18.5
+2026-12-28T12:57:33Z,Molding,MLD03,Running,,0
 2026-12-07T12:44:03Z,Molding,MLD04,Running,,0
 2026-12-07T13:26:44Z,Molding,MLD04,Down,Blocked - Downstream,8.4
 2026-12-07T13:35:11Z,Molding,MLD04,Running,,0
@@ -2148,6 +2155,8 @@ ts,factory,line,state,reason,duration_min
 2026-12-27T03:16:41Z,Molding,MLD04,Down,Starved - Upstream,15.6
 2026-12-27T03:32:17Z,Molding,MLD04,Running,,0
 2026-12-27T04:00:00Z,Molding,MLD04,Down,Outside production hours,0
+2026-12-28T12:24:08Z,Molding,MLD04,Down,Starved - Upstream,12.5
+2026-12-28T12:36:39Z,Molding,MLD04,Running,,0
 2026-12-07T12:10:47Z,Molding,MLD05,Down,Change Over - Line clearance,73.7
 2026-12-07T13:24:32Z,Molding,MLD05,Running,,0
 2026-12-07T14:40:06Z,Molding,MLD05,Down,Blocked - Downstream,11.1
@@ -2574,6 +2583,7 @@ ts,factory,line,state,reason,duration_min
 2026-12-27T03:37:33Z,Molding,MLD05,Down,Jam,21.0
 2026-12-27T03:58:30Z,Molding,MLD05,Running,,0
 2026-12-27T04:00:00Z,Molding,MLD05,Down,Outside production hours,0
+2026-12-28T12:27:46Z,Molding,MLD05,Running,,0
 2026-12-07T13:19:55Z,Molding,MLD06,Down,No Operator,13.2
 2026-12-07T13:33:07Z,Molding,MLD06,Running,,0
 2026-12-07T14:37:59Z,Molding,MLD06,Down,Starved - Upstream,14.7
@@ -2996,7 +3006,7 @@ ts,factory,line,state,reason,duration_min
 2026-12-27T03:48:55Z,Molding,MLD06,Down,Jam,6.2
 2026-12-27T03:55:09Z,Molding,MLD06,Running,,0
 2026-12-27T04:00:00Z,Molding,MLD06,Down,Outside production hours,0
-2026-12-07T12:33:15Z,Molding,MLD07,Down,Starved - Upstream,19.0
+2026-12-28T12:14:41Z,Molding,MLD06,Running,,0
 2026-12-07T12:52:16Z,Molding,MLD07,Running,,0
 2026-12-07T14:03:39Z,Molding,MLD07,Down,Jam,9.5
 2026-12-07T14:13:08Z,Molding,MLD07,Running,,0
@@ -3367,6 +3377,8 @@ ts,factory,line,state,reason,duration_min
 2026-12-27T02:19:15Z,Molding,MLD07,Down,Change Over - Line clearance,40.9
 2026-12-27T03:00:12Z,Molding,MLD07,Running,,0
 2026-12-27T04:00:00Z,Molding,MLD07,Down,Outside production hours,0
+2026-12-28T12:36:44Z,Molding,MLD07,Down,Jam,20.5
+2026-12-28T12:57:16Z,Molding,MLD07,Running,,0
 2026-12-07T12:45:46Z,Coating,COT01,Down,Starved - Upstream,16.6
 2026-12-07T13:02:20Z,Coating,COT01,Running,,0
 2026-12-07T13:31:42Z,Coating,COT01,Down,Quality Hold,43.0
@@ -4209,7 +4221,8 @@ ts,factory,line,state,reason,duration_min
 2026-12-27T03:11:08Z,Coating,COT02,Running,,0
 2026-12-27T03:52:26Z,Coating,COT02,Down,No Operator,21.1
 2026-12-27T04:00:00Z,Coating,COT02,Down,Outside production hours,0
-2026-12-07T12:10:09Z,Coating,COT03,Down,No Operator,17.2
+2026-12-28T12:36:43Z,Coating,COT02,Down,Starved - Upstream,17.4
+2026-12-28T12:54:08Z,Coating,COT02,Running,,0
 2026-12-07T12:27:19Z,Coating,COT03,Running,,0
 2026-12-07T13:57:05Z,Coating,COT03,Down,No Operator,29.2
 2026-12-07T14:26:19Z,Coating,COT03,Running,,0
@@ -4616,7 +4629,6 @@ ts,factory,line,state,reason,duration_min
 2026-12-27T03:05:05Z,Coating,COT03,Down,Starved - Upstream,19.3
 2026-12-27T03:24:24Z,Coating,COT03,Running,,0
 2026-12-27T04:00:00Z,Coating,COT03,Down,Outside production hours,0
-2026-12-07T12:18:20Z,Packaging,PKG04,Down,Starved - Upstream,16.7
 2026-12-07T12:35:03Z,Packaging,PKG04,Running,,0
 2026-12-07T13:10:51Z,Packaging,PKG04,Down,Jam,15.0
 2026-12-07T13:25:53Z,Packaging,PKG04,Running,,0
@@ -5035,7 +5047,6 @@ ts,factory,line,state,reason,duration_min
 2026-12-27T02:23:54Z,Packaging,PKG04,Running,,0
 2026-12-27T03:36:48Z,Packaging,PKG04,Down,Change Over - Line clearance,50.1
 2026-12-27T04:00:00Z,Packaging,PKG04,Down,Outside production hours,0
-2026-12-07T12:21:26Z,Packaging,PKG05,Down,Starved - Upstream,13.3
 2026-12-07T12:34:43Z,Packaging,PKG05,Running,,0
 2026-12-07T13:51:39Z,Packaging,PKG05,Down,Change Over - Line clearance,75.0
 2026-12-07T15:06:36Z,Packaging,PKG05,Running,,0
@@ -5410,7 +5421,7 @@ ts,factory,line,state,reason,duration_min
 2026-12-27T02:35:44Z,Packaging,PKG05,Down,Starved - Upstream,17.9
 2026-12-27T02:53:37Z,Packaging,PKG05,Running,,0
 2026-12-27T04:00:00Z,Packaging,PKG05,Down,Outside production hours,0
-2026-12-07T12:26:08Z,Packaging,PKG06,Down,Jam,23.5
+2026-12-28T12:40:17Z,Packaging,PKG05,Down,Change Over - Line clearance,68.4
 2026-12-07T12:49:38Z,Packaging,PKG06,Running,,0
 2026-12-07T14:17:26Z,Packaging,PKG06,Down,E-Stop,9.0
 2026-12-07T14:26:29Z,Packaging,PKG06,Running,,0
@@ -5829,8 +5840,7 @@ ts,factory,line,state,reason,duration_min
 2026-12-27T03:17:56Z,Packaging,PKG06,Down,Jam,24.4
 2026-12-27T03:42:18Z,Packaging,PKG06,Running,,0
 2026-12-27T04:00:00Z,Packaging,PKG06,Down,Outside production hours,0
-2026-12-07T12:13:59Z,Packaging,PKG07,Running,,0
-2026-12-07T12:41:07Z,Packaging,PKG07,Down,Blocked - Downstream,14.5
+2026-12-28T12:40:17Z,Packaging,PKG06,Running,,0
 2026-12-07T12:55:35Z,Packaging,PKG07,Running,,0
 2026-12-07T14:29:54Z,Packaging,PKG07,Down,Jam,5.1
 2026-12-07T14:35:01Z,Packaging,PKG07,Running,,0
@@ -6668,6 +6678,7 @@ ts,factory,line,state,reason,duration_min
 2026-12-27T02:25:20Z,Packaging,PKG08,Down,Jam,18.2
 2026-12-27T02:43:30Z,Packaging,PKG08,Running,,0
 2026-12-27T04:00:00Z,Packaging,PKG08,Down,Outside production hours,0
+2026-12-28T12:30:50Z,Packaging,PKG08,Down,Change Over - Line clearance,73.7
 2026-12-07T12:19:35Z,Kitting,KIT03,Running,,0
 2026-12-07T13:21:14Z,Kitting,KIT03,Down,Starved - Upstream,14.0
 2026-12-07T13:35:16Z,Kitting,KIT03,Running,,0
@@ -7896,7 +7907,8 @@ ts,factory,line,state,reason,duration_min
 2026-12-27T01:45:06Z,Kitting,KIT05,Running,,0
 2026-12-27T03:00:46Z,Kitting,KIT05,Down,Scheduled Downtime,96.9
 2026-12-27T04:00:00Z,Kitting,KIT05,Down,Outside production hours,0
-2026-12-07T12:43:09Z,Kitting,KIT07,Down,No Operator,15.9
+2026-12-28T12:08:41Z,Kitting,KIT05,Down,Change Over - Line clearance,50.2
+2026-12-28T12:58:50Z,Kitting,KIT05,Running,,0
 2026-12-07T12:59:06Z,Kitting,KIT07,Running,,0
 2026-12-07T14:18:22Z,Kitting,KIT07,Down,Starved - Upstream,16.3
 2026-12-07T14:34:39Z,Kitting,KIT07,Running,,0
@@ -8330,7 +8342,7 @@ ts,factory,line,state,reason,duration_min
 2026-12-27T01:52:53Z,Kitting,KIT07,Running,,0
 2026-12-27T03:17:53Z,Kitting,KIT07,Down,Scheduled Downtime,229.0
 2026-12-27T04:00:00Z,Kitting,KIT07,Down,Outside production hours,0
-2026-12-07T12:08:36Z,Kitting,KIT08,Down,No Operator,28.6
+2026-12-28T12:45:42Z,Kitting,KIT07,Running,,0
 2026-12-07T12:37:13Z,Kitting,KIT08,Running,,0
 2026-12-07T13:44:29Z,Kitting,KIT08,Down,Change Over - Line clearance,68.3
 2026-12-07T14:52:44Z,Kitting,KIT08,Running,,0
