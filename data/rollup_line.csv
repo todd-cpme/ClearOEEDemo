@@ -1,22 +1,22 @@
 factory,line,pass,fail,yield_pct,oee_pct,state,reason,duration_min
-Assembly,ASM01,8539,280,96.83,62.78,Running,,0
-Assembly,ASM02,7125,301,95.95,59.38,Running,,0
-Assembly,ASM05,6194,103,98.36,48.39,Running,,0
-Molding,MLD03,5397,136,97.54,48.18,Down,Jam,18
-Molding,MLD04,6862,112,98.39,51.99,Running,,0
-Molding,MLD05,3217,165,95.12,27.73,Down,Scheduled Downtime,43
-Molding,MLD06,5314,279,95.01,49.19,Running,,0
-Molding,MLD07,1705,60,96.6,21.85,Running,,0
-Coating,COT01,3876,102,97.44,40.38,Running,,0
-Coating,COT02,7068,201,97.23,55.22,Running,,0
-Coating,COT03,6487,129,98.05,54.07,Running,,0
-Packaging,PKG04,5711,328,94.57,47.59,Running,,0
-Packaging,PKG05,2356,364,86.62,22.65,Down,Quality Hold,37
-Packaging,PKG06,4955,419,92.2,39.96,Running,,0
-Packaging,PKG07,3186,354,90.0,33.19,Running,,0
-Packaging,PKG08,5767,646,89.93,45.05,Running,,0
-Kitting,KIT03,7405,73,99.02,61.7,Down,Starved - Upstream,7
-Kitting,KIT04,8253,121,98.56,62.52,Running,,0
-Kitting,KIT05,5215,78,98.53,44.95,Down,Starved - Upstream,4
-Kitting,KIT07,7277,68,99.07,60.64,Running,,0
-Kitting,KIT08,5618,122,97.87,45.3,Running,,0
+Assembly,ASM01,22376,775,96.65,59.83,Running,,0
+Assembly,ASM02,19686,834,95.94,59.65,Running,,0
+Assembly,ASM05,23007,400,98.29,65.36,Running,,0
+Molding,MLD03,14447,356,97.6,46.9,Running,,0
+Molding,MLD04,19606,295,98.52,54.01,Running,,0
+Molding,MLD05,10377,606,94.48,35.78,Down,Blocked - Downstream,4
+Molding,MLD06,14463,688,95.46,48.69,Running,,0
+Molding,MLD07,9879,383,96.27,38.0,Running,,0
+Coating,COT01,9697,307,96.93,40.4,Running,,0
+Coating,COT02,20622,562,97.35,58.58,Down,Change Over - Line clearance,15
+Coating,COT03,13940,256,98.2,51.64,Running,,0
+Packaging,PKG04,10785,637,94.42,44.94,Down,Scheduled Downtime,141
+Packaging,PKG05,8638,1426,85.83,30.2,Running,,0
+Packaging,PKG06,17628,1523,92.05,51.7,Down,Change Over - Line clearance,14
+Packaging,PKG07,7962,916,89.68,33.18,Down,Scheduled Downtime,56
+Packaging,PKG08,14271,1598,89.93,40.54,Running,,0
+Kitting,KIT03,18014,355,98.07,54.59,Running,,0
+Kitting,KIT04,22840,312,98.65,62.92,Running,,0
+Kitting,KIT05,12970,269,97.97,40.65,Down,E-Stop,5
+Kitting,KIT07,18268,108,99.41,60.89,Running,,0
+Kitting,KIT08,17276,326,98.15,50.66,Running,,0
