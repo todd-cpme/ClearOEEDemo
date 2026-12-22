@@ -1,48 +1,4 @@
 ts,factory,line,level,src,message
-2026-12-18T03:40:21Z,Coating,COT03,warn,VIS,Camera 2 calibration drift detected - contrast margin low
-2026-12-18T03:40:31Z,Packaging,PKG06,error,MES,QUALITY HOLD - lot paused pending QA disposition
-2026-12-18T03:42:33Z,Kitting,KIT05,info,MES,Hourly production: pass=3394 fail=224 yield=96.2%
-2026-12-18T03:42:40Z,Coating,COT03,error,MES,QUALITY HOLD - lot paused pending QA disposition
-2026-12-18T03:43:20Z,Packaging,PKG05,info,PLC,Fault reset - line restart
-2026-12-18T03:43:23Z,Assembly,ASM01,warn,VIS,Vision reject burst: 6 consecutive rejects - self-cleared
-2026-12-18T03:43:39Z,Molding,MLD05,info,PLC,Recipe SKU-1042 downloaded to PLC - parameters verified
-2026-12-18T03:45:20Z,Packaging,PKG05,info,PLC,Ramp to rate complete (2600 uph)
-2026-12-18T03:45:47Z,Kitting,KIT04,info,MES,Hourly production: pass=1885 fail=198 yield=88.8%
-2026-12-18T03:46:07Z,Molding,MLD04,warn,PLC,Infeed conveyor low - upstream supply degraded
-2026-12-18T03:46:44Z,Kitting,KIT03,info,PLC,Product present at infeed - auto restart
-2026-12-18T03:47:22Z,Packaging,PKG08,info,MES,Hourly production: pass=2951 fail=299 yield=90.3%
-2026-12-18T03:47:29Z,Packaging,PKG07,info,MES,Hourly production: pass=2493 fail=161 yield=97.8%
-2026-12-18T03:48:06Z,Molding,MLD03,warn,PLC,Infeed conveyor low - upstream supply degraded
-2026-12-18T03:48:16Z,Packaging,PKG04,info,MES,Hourly production: pass=1910 fail=61 yield=96.2%
-2026-12-18T03:48:17Z,Coating,COT02,info,MES,Line clearance checklist item complete: infeed cleared
-2026-12-18T03:48:32Z,Molding,MLD04,error,PLC,E310 STARVED - no product at infeed photo-eye for 60s
-2026-12-18T03:50:09Z,Molding,MLD03,error,PLC,E310 STARVED - no product at infeed photo-eye for 60s
-2026-12-18T03:51:43Z,Molding,MLD04,info,HMI,Alarm E310 acknowledged by operator
-2026-12-18T03:52:28Z,Molding,MLD03,info,HMI,Alarm E310 acknowledged by operator
-2026-12-18T03:53:35Z,Kitting,KIT08,info,PLC,Recipe SKU-2311 downloaded to PLC - parameters verified
-2026-12-18T03:53:38Z,Assembly,ASM02,info,MES,PM task complete: lubrication / inspection checklist
-2026-12-18T03:55:47Z,Packaging,PKG05,info,MES,Hourly production: pass=3216 fail=292 yield=96.8%
-2026-12-18T03:58:15Z,Packaging,PKG06,info,MES,QA sampling in progress - 32 pc AQL pull
-2026-12-18T03:59:39Z,Molding,MLD05,info,PLC,Master reset - line restart
-2026-12-18T04:01:45Z,Molding,MLD03,info,PLC,Product present at infeed - auto restart
-2026-12-18T04:02:09Z,Molding,MLD05,info,PLC,Ramp to rate complete (2900 uph)
-2026-12-18T04:04:25Z,Molding,MLD04,info,PLC,Product present at infeed - auto restart
-2026-12-18T04:04:25Z,Coating,COT03,info,MES,QA sampling in progress - 32 pc AQL pull
-2026-12-18T04:08:16Z,Coating,COT01,info,PLC,LOTO removed
-2026-12-18T04:09:15Z,Coating,COT02,info,MES,Line clearance checklist item complete: reject bin verified empty
-2026-12-18T04:09:23Z,Kitting,KIT08,info,PLC,Master reset - line restart
-2026-12-18T04:10:16Z,Coating,COT01,info,PLC,Master reset - line restart
-2026-12-18T04:11:53Z,Kitting,KIT08,info,PLC,Ramp to rate complete (3100 uph)
-2026-12-18T04:15:58Z,Packaging,PKG06,info,MES,"QA disposition: RELEASE - hold lifted, line restart"
-2026-12-18T04:26:11Z,Coating,COT03,info,MES,"QA disposition: RELEASE - hold lifted, line restart"
-2026-12-18T04:30:13Z,Coating,COT02,info,PLC,Recipe SKU-2311 downloaded to PLC - parameters verified
-2026-12-18T04:41:27Z,Molding,MLD07,info,MES,PM task complete: lubrication / inspection checklist
-2026-12-18T04:44:12Z,Coating,COT02,info,PLC,Master reset - line restart
-2026-12-18T04:46:42Z,Coating,COT02,info,PLC,Ramp to rate complete (3200 uph)
-2026-12-18T05:39:34Z,Assembly,ASM02,info,PLC,LOTO removed
-2026-12-18T05:41:34Z,Assembly,ASM02,info,PLC,Master reset - line restart
-2026-12-18T06:24:43Z,Molding,MLD07,info,PLC,LOTO removed
-2026-12-18T06:26:43Z,Molding,MLD07,info,PLC,Master reset - line restart
 2026-12-18T11:54:03Z,Packaging,PKG05,info,MES,PM work order WO-49037 scheduled - line will stop at end of current lot
 2026-12-18T11:58:46Z,Molding,MLD04,warn,PLC,Infeed backlog high - accumulation table at 85%
 2026-12-18T12:00:46Z,Coating,COT02,info,MES,Hourly production: pass=2796 fail=209 yield=97.3%
@@ -4599,3 +4555,35 @@ ts,factory,line,level,src,message
 2026-12-22T03:39:29Z,Coating,COT02,info,MES,Change over started - line clearance in progress
 2026-12-22T03:39:29Z,Coating,COT02,info,PLC,Guard door opened - operator station 1
 2026-12-22T03:39:42Z,Kitting,KIT04,info,MES,PM task complete: lubrication / inspection checklist
+2026-12-22T03:43:41Z,Kitting,KIT08,info,PLC,Downstream cleared - auto restart
+2026-12-22T03:44:45Z,Kitting,KIT07,info,MES,Line clearance checklist item complete: infeed cleared
+2026-12-22T03:44:59Z,Molding,MLD05,warn,VIS,Vision reject burst: 4 consecutive rejects - self-cleared
+2026-12-22T03:47:26Z,Coating,COT02,info,MES,Line clearance checklist item complete: infeed cleared
+2026-12-22T03:52:06Z,Assembly,ASM05,info,MES,Operator T.Nguyen signed in at station 1
+2026-12-22T03:53:03Z,Packaging,PKG08,warn,HMI,Operator sign-in timeout - line paused (break / shift relief)
+2026-12-22T03:53:06Z,Kitting,KIT03,warn,VIS,Vision reject burst: 10 consecutive rejects - self-cleared
+2026-12-22T03:53:44Z,Molding,MLD04,warn,HMI,Operator sign-in timeout - line paused (break / shift relief)
+2026-12-22T03:53:44Z,Coating,COT01,info,MES,Operator D.Okafor signed in at station 1
+2026-12-22T03:55:19Z,Kitting,KIT07,info,MES,Line clearance checklist item complete: reject bin verified empty
+2026-12-22T03:55:47Z,Coating,COT03,warn,PLC,Discharge back-pressure rising - downstream accumulation at 90%
+2026-12-22T03:56:01Z,Kitting,KIT05,warn,PLC,Infeed conveyor low - upstream supply degraded
+2026-12-22T03:57:22Z,Packaging,PKG05,info,PLC,Recipe SKU-2311 downloaded to PLC - parameters verified
+2026-12-22T03:58:09Z,Kitting,KIT05,error,PLC,E310 STARVED - no product at infeed photo-eye for 60s
+2026-12-22T03:59:06Z,Coating,COT03,error,PLC,"E311 BLOCKED - discharge full, line paused"
+2026-12-22T03:59:23Z,Coating,COT02,info,MES,Line clearance checklist item complete: reject bin verified empty
+2026-12-22T04:01:04Z,Kitting,KIT05,info,HMI,Alarm E310 acknowledged by operator
+2026-12-22T04:03:36Z,Coating,COT03,info,PLC,Downstream cleared - auto restart
+2026-12-22T04:05:53Z,Kitting,KIT07,info,PLC,Recipe SKU-1179 downloaded to PLC - parameters verified
+2026-12-22T04:06:23Z,Packaging,PKG08,info,HMI,Operator K.Simmons signed in - line restart
+2026-12-22T04:09:05Z,Kitting,KIT04,info,PLC,LOTO removed
+2026-12-22T04:09:46Z,Packaging,PKG05,info,PLC,Master reset - line restart
+2026-12-22T04:11:05Z,Kitting,KIT04,info,PLC,Master reset - line restart
+2026-12-22T04:11:19Z,Coating,COT02,info,PLC,Recipe SKU-1042 downloaded to PLC - parameters verified
+2026-12-22T04:12:16Z,Packaging,PKG05,info,PLC,Ramp to rate complete (2600 uph)
+2026-12-22T04:12:44Z,Kitting,KIT05,info,PLC,Product present at infeed - auto restart
+2026-12-22T04:12:55Z,Kitting,KIT07,info,PLC,Master reset - line restart
+2026-12-22T04:15:25Z,Kitting,KIT07,info,PLC,Ramp to rate complete (3000 uph)
+2026-12-22T04:18:52Z,Molding,MLD07,info,PLC,Product present at infeed - auto restart
+2026-12-22T04:19:16Z,Coating,COT02,info,PLC,Master reset - line restart
+2026-12-22T04:21:46Z,Coating,COT02,info,PLC,Ramp to rate complete (3200 uph)
+2026-12-22T04:22:33Z,Molding,MLD04,info,HMI,Operator M.Chen signed in - line restart
