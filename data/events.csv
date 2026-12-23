@@ -1,41 +1,9 @@
 ts,factory,line,level,src,message
-2026-12-19T12:00:27Z,Kitting,KIT04,info,MES,Recipe change queued: SKU-1179 -> SKU-1042
-2026-12-19T12:03:39Z,Molding,MLD06,info,MES,Hourly production: pass=3354 fail=133 yield=98.9%
-2026-12-19T12:04:16Z,Molding,MLD03,info,MES,Hourly production: pass=2888 fail=102 yield=93.4%
-2026-12-19T12:04:42Z,Kitting,KIT08,warn,VIS,Vision reject burst: 6 consecutive rejects - self-cleared
-2026-12-19T12:05:55Z,Kitting,KIT07,warn,PLC,Infeed conveyor low - upstream supply degraded
-2026-12-19T12:06:47Z,Kitting,KIT04,info,MES,Change over started - line clearance in progress
-2026-12-19T12:06:47Z,Kitting,KIT04,info,PLC,Guard door opened - operator station 1
-2026-12-19T12:08:12Z,Kitting,KIT07,error,PLC,E310 STARVED - no product at infeed photo-eye for 60s
-2026-12-19T12:08:20Z,Molding,MLD04,warn,PLC,Infeed backlog high - accumulation table at 85%
-2026-12-19T12:09:17Z,Molding,MLD04,warn,PLC,Torque limit warning - infeed screw drive
-2026-12-19T12:09:27Z,Kitting,KIT07,info,HMI,Alarm E310 acknowledged by operator
-2026-12-19T12:09:37Z,Kitting,KIT08,error,PLC,E001 E-STOP PRESSED - operator station 2 - safety circuit open
-2026-12-19T12:10:31Z,Packaging,PKG06,info,MES,Operator R.Patel signed in at station 1
-2026-12-19T12:11:45Z,Packaging,PKG05,info,MES,Hourly production: pass=2722 fail=181 yield=98.4%
-2026-12-19T12:11:48Z,Packaging,PKG07,warn,VIS,Vision reject rate high: rolling 15 min at 5.8% (limit 3.0%)
-2026-12-19T12:12:59Z,Molding,MLD04,error,PLC,E201 INFEED JAM - line stopped by PLC interlock
-2026-12-19T12:13:20Z,Kitting,KIT08,info,HMI,E-stop reset - safety circuit closed
-2026-12-19T12:14:23Z,Coating,COT01,info,MES,Hourly production: pass=1557 fail=179 yield=91.2%
-2026-12-19T12:14:27Z,Kitting,KIT07,info,PLC,Product present at infeed - auto restart
-2026-12-19T12:16:17Z,Molding,MLD04,info,HMI,Alarm E201 acknowledged by operator
-2026-12-19T12:16:33Z,Kitting,KIT05,warn,PLC,Infeed conveyor low - upstream supply degraded
-2026-12-19T12:17:02Z,Kitting,KIT08,info,PLC,Safety reset complete - master reset - line restart
-2026-12-19T12:17:56Z,Packaging,PKG08,info,MES,Hourly production: pass=3061 fail=162 yield=95.3%
-2026-12-19T12:18:23Z,Packaging,PKG07,warn,VIS,Camera 2 calibration drift detected - contrast margin low
-2026-12-19T12:19:28Z,Kitting,KIT05,error,PLC,E310 STARVED - no product at infeed photo-eye for 60s
-2026-12-19T12:20:20Z,Packaging,PKG07,error,MES,QUALITY HOLD - lot paused pending QA disposition
-2026-12-19T12:20:37Z,Coating,COT02,warn,HMI,Operator sign-in timeout - line paused (break / shift relief)
-2026-12-19T12:20:51Z,Molding,MLD07,info,MES,Hourly production: pass=3109 fail=276 yield=88.1%
-2026-12-19T12:23:05Z,Kitting,KIT05,info,HMI,Alarm E310 acknowledged by operator
-2026-12-19T12:24:19Z,Kitting,KIT04,info,MES,Line clearance checklist item complete: infeed cleared
-2026-12-19T12:26:32Z,Coating,COT01,warn,PLC,Infeed conveyor low - upstream supply degraded
-2026-12-19T12:28:04Z,Assembly,ASM02,warn,VIS,Vision reject rate high: rolling 15 min at 5.5% (limit 3.0%)
+2026-12-19T12:28:45Z,Assembly,ASM02,warn,VIS,Camera 2 calibration drift detected - contrast margin low
 2026-12-19T12:28:46Z,Kitting,KIT03,warn,PLC,Infeed backlog high - accumulation table at 85%
 2026-12-19T12:30:34Z,Molding,MLD04,info,HMI,Jam cleared - guards closed
 2026-12-19T12:31:02Z,Coating,COT01,error,PLC,E310 STARVED - no product at infeed photo-eye for 60s
 2026-12-19T12:31:31Z,Packaging,PKG07,info,MES,QA sampling in progress - 32 pc AQL pull
-2026-12-19T12:32:03Z,Assembly,ASM02,warn,VIS,Camera 2 calibration drift detected - contrast margin low
 2026-12-19T12:32:16Z,Packaging,PKG04,warn,VIS,Vision reject burst: 12 consecutive rejects - self-cleared
 2026-12-19T12:32:30Z,Coating,COT01,info,HMI,Alarm E310 acknowledged by operator
 2026-12-19T12:33:15Z,Kitting,KIT08,info,MES,Hourly production: pass=1824 fail=136 yield=94.1%
@@ -54,7 +22,7 @@ ts,factory,line,level,src,message
 2026-12-19T12:39:48Z,Molding,MLD03,info,HMI,E-stop reset - safety circuit closed
 2026-12-19T12:40:03Z,Kitting,KIT03,info,HMI,Jam cleared - guards closed
 2026-12-19T12:40:07Z,Kitting,KIT08,warn,PLC,Servo temperature high warning - capper axis (78 C)
-2026-12-19T12:41:03Z,Coating,COT02,info,HMI,Operator K.Simmons signed in - line restart
+2026-12-19T12:41:03Z,Coating,COT02,info,HMI,Operator J.Alvarez signed in - line restart
 2026-12-19T12:41:15Z,Kitting,KIT03,info,PLC,Fault reset - line restart
 2026-12-19T12:42:03Z,Molding,MLD03,info,PLC,Safety reset complete - master reset - line restart
 2026-12-19T12:42:42Z,Packaging,PKG07,info,MES,"QA disposition: RELEASE - hold lifted, line restart"
@@ -4683,3 +4651,32 @@ ts,factory,line,level,src,message
 2026-12-23T05:29:31Z,Kitting,KIT04,info,PLC,Master reset - line restart
 2026-12-23T06:19:29Z,Coating,COT02,info,PLC,LOTO removed
 2026-12-23T06:21:29Z,Coating,COT02,info,PLC,Master reset - line restart
+2026-12-23T11:50:28Z,Coating,COT03,info,MES,Recipe change queued: SKU-2311 -> SKU-1042
+2026-12-23T11:56:21Z,Kitting,KIT08,info,MES,Recipe change queued: SKU-1179 -> SKU-1179
+2026-12-23T11:57:57Z,Packaging,PKG04,warn,PLC,Discharge back-pressure rising - downstream accumulation at 90%
+2026-12-23T12:01:49Z,Assembly,ASM01,info,MES,Hourly production: pass=3289 fail=133 yield=94.5%
+2026-12-23T12:02:18Z,Packaging,PKG04,error,PLC,"E311 BLOCKED - discharge full, line paused"
+2026-12-23T12:04:35Z,Kitting,KIT08,info,MES,Change over started - line clearance in progress
+2026-12-23T12:04:35Z,Kitting,KIT08,info,PLC,Guard door opened - operator station 1
+2026-12-23T12:04:54Z,Coating,COT03,info,MES,Change over started - line clearance in progress
+2026-12-23T12:04:54Z,Coating,COT03,info,PLC,Guard door opened - operator station 1
+2026-12-23T12:05:47Z,Kitting,KIT05,warn,HMI,Operator sign-in timeout - line paused (break / shift relief)
+2026-12-23T12:08:52Z,Packaging,PKG08,warn,PLC,Discharge back-pressure rising - downstream accumulation at 90%
+2026-12-23T12:12:19Z,Packaging,PKG08,error,PLC,"E311 BLOCKED - discharge full, line paused"
+2026-12-23T12:14:04Z,Assembly,ASM02,warn,VIS,Vision reject rate high: rolling 15 min at 3.6% (limit 3.0%)
+2026-12-23T12:15:13Z,Kitting,KIT08,info,MES,Line clearance checklist item complete: infeed cleared
+2026-12-23T12:15:23Z,Packaging,PKG04,info,PLC,Downstream cleared - auto restart
+2026-12-23T12:16:25Z,Packaging,PKG08,info,PLC,Downstream cleared - auto restart
+2026-12-23T12:17:30Z,Molding,MLD07,warn,HMI,Operator sign-in timeout - line paused (break / shift relief)
+2026-12-23T12:17:46Z,Assembly,ASM02,info,MES,Hourly production: pass=3196 fail=159 yield=93.0%
+2026-12-23T12:17:56Z,Packaging,PKG05,info,MES,Hourly production: pass=2589 fail=36 yield=90.5%
+2026-12-23T12:18:39Z,Assembly,ASM02,warn,VIS,Camera 2 calibration drift detected - contrast margin low
+2026-12-23T12:18:57Z,Kitting,KIT05,info,HMI,Operator J.Alvarez signed in - line restart
+2026-12-23T12:20:05Z,Coating,COT03,info,MES,Line clearance checklist item complete: infeed cleared
+2026-12-23T12:20:14Z,Molding,MLD05,warn,PLC,Infeed conveyor low - upstream supply degraded
+2026-12-23T12:20:43Z,Packaging,PKG04,info,MES,Hourly production: pass=2310 fail=98 yield=98.2%
+2026-12-23T12:22:27Z,Molding,MLD05,error,PLC,E310 STARVED - no product at infeed photo-eye for 60s
+2026-12-23T12:23:06Z,Assembly,ASM02,error,MES,QUALITY HOLD - lot paused pending QA disposition
+2026-12-23T12:24:14Z,Packaging,PKG08,info,MES,Hourly production: pass=2965 fail=125 yield=94.4%
+2026-12-23T12:24:43Z,Molding,MLD05,info,HMI,Alarm E310 acknowledged by operator
+2026-12-23T12:26:18Z,Molding,MLD07,info,HMI,Operator M.Chen signed in - line restart
