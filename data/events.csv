@@ -4579,3 +4579,26 @@ ts,factory,line,level,src,message
 2026-12-24T04:43:04Z,Coating,COT01,info,PLC,Recipe SKU-2311 downloaded to PLC - parameters verified
 2026-12-24T04:55:51Z,Coating,COT01,info,PLC,Master reset - line restart
 2026-12-24T04:58:21Z,Coating,COT01,info,PLC,Ramp to rate complete (2400 uph)
+2026-12-24T11:59:44Z,Packaging,PKG07,info,MES,Recipe change queued: SKU-2044 -> SKU-2044
+2026-12-24T12:00:02Z,Assembly,ASM02,info,MES,Hourly production: pass=3046 fail=163 yield=96.7%
+2026-12-24T12:05:49Z,Kitting,KIT04,info,MES,Hourly production: pass=1629 fail=48 yield=89.3%
+2026-12-24T12:09:18Z,Kitting,KIT03,warn,PLC,Torque limit warning - infeed screw drive
+2026-12-24T12:09:25Z,Assembly,ASM05,warn,VIS,Vision reject burst: 12 consecutive rejects - self-cleared
+2026-12-24T12:09:36Z,Kitting,KIT03,warn,PLC,Infeed backlog high - accumulation table at 85%
+2026-12-24T12:10:21Z,Assembly,ASM05,warn,PLC,Servo temperature high warning - capper axis (78 C)
+2026-12-24T12:12:05Z,Kitting,KIT03,info,MES,Hourly production: pass=2064 fail=127 yield=92.2%
+2026-12-24T12:13:08Z,Kitting,KIT03,error,PLC,E201 INFEED JAM - line stopped by PLC interlock
+2026-12-24T12:13:24Z,Packaging,PKG07,info,MES,Change over started - line clearance in progress
+2026-12-24T12:13:24Z,Packaging,PKG07,info,PLC,Guard door opened - operator station 1
+2026-12-24T12:14:45Z,Molding,MLD07,info,MES,Hourly production: pass=3107 fail=263 yield=96.0%
+2026-12-24T12:15:33Z,Molding,MLD06,info,MES,Hourly production: pass=2638 fail=85 yield=96.2%
+2026-12-24T12:16:17Z,Kitting,KIT03,info,HMI,Alarm E201 acknowledged by operator
+2026-12-24T12:19:34Z,Kitting,KIT05,info,MES,Hourly production: pass=3395 fail=151 yield=91.7%
+2026-12-24T12:24:24Z,Packaging,PKG05,info,MES,Hourly production: pass=2271 fail=153 yield=91.3%
+2026-12-24T12:26:41Z,Molding,MLD06,info,MES,Operator J.Alvarez signed in at station 1
+2026-12-24T12:26:50Z,Packaging,PKG07,info,MES,Line clearance checklist item complete: infeed cleared
+2026-12-24T12:29:25Z,Kitting,KIT08,info,MES,Hourly production: pass=3277 fail=172 yield=98.3%
+2026-12-24T12:29:56Z,Kitting,KIT03,info,HMI,Jam cleared - guards closed
+2026-12-24T12:30:42Z,Molding,MLD06,warn,HMI,Operator sign-in timeout - line paused (break / shift relief)
+2026-12-24T12:34:08Z,Kitting,KIT03,info,PLC,Fault reset - line restart
+2026-12-24T12:36:08Z,Kitting,KIT03,info,PLC,Ramp to rate complete (3000 uph)
