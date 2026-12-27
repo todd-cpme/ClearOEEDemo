@@ -1,22 +1,22 @@
 factory,line,pass,fail,yield_pct,oee_pct,state,reason,duration_min
-Assembly,ASM01,19585,646,96.81,52.37,Running,,0
-Assembly,ASM02,19087,753,96.2,57.84,Running,,0
-Assembly,ASM05,15345,315,97.99,59.94,Down,Scheduled Downtime,208
-Molding,MLD03,15118,321,97.92,59.99,Running,,0
-Molding,MLD04,20138,338,98.35,55.48,Running,,0
-Molding,MLD05,13131,754,94.57,41.16,Running,,0
-Molding,MLD06,12963,618,95.45,43.64,Running,,0
-Molding,MLD07,10922,377,96.66,46.68,Down,Scheduled Downtime,61
-Coating,COT01,12435,404,96.85,47.1,Running,,0
-Coating,COT02,18916,670,96.58,53.74,Running,,0
-Coating,COT03,17309,407,97.7,52.46,Running,,0
-Packaging,PKG04,15425,1037,93.7,46.74,Down,Jam,7
-Packaging,PKG05,8197,1213,87.11,28.66,Running,,0
-Packaging,PKG06,10198,902,91.87,41.12,Running,,0
-Packaging,PKG07,9570,965,90.84,36.25,Running,,0
-Packaging,PKG08,11579,1312,89.82,45.23,Running,,0
-Kitting,KIT03,15491,275,98.26,64.55,Running,,0
-Kitting,KIT04,26030,400,98.49,71.71,Running,,0
-Kitting,KIT05,16180,466,97.2,50.72,Down,Jam,3
-Kitting,KIT07,20422,144,99.3,61.88,Running,,0
-Kitting,KIT08,18345,252,98.64,53.8,Running,,0
+Assembly,ASM01,26515,804,97.06,55.71,Down,Starved - Upstream,11
+Assembly,ASM02,23901,965,96.12,56.91,Running,,0
+Assembly,ASM05,19960,408,98.0,56.7,Running,,0
+Molding,MLD03,19558,457,97.72,58.21,Running,,0
+Molding,MLD04,24318,386,98.44,52.64,Down,Change Over - Line clearance,26
+Molding,MLD05,17091,1018,94.38,42.09,Running,,0
+Molding,MLD06,16990,818,95.41,44.95,Running,,0
+Molding,MLD07,13703,488,96.56,47.92,Running,,0
+Coating,COT01,14740,472,96.9,43.87,Down,Change Over - Line clearance,67
+Coating,COT02,23719,781,96.81,52.95,Down,No Operator,15
+Coating,COT03,22420,528,97.7,53.38,Running,,0
+Packaging,PKG04,20091,1297,93.94,47.84,Running,,0
+Packaging,PKG05,10476,1546,87.14,28.79,Down,Change Over - Line clearance,28
+Packaging,PKG06,16016,1397,91.98,46.96,Running,,0
+Packaging,PKG07,11787,1194,90.8,35.08,Running,,0
+Packaging,PKG08,15604,1772,89.8,44.33,Running,,0
+Kitting,KIT03,20204,338,98.35,61.23,Running,,0
+Kitting,KIT04,33164,511,98.48,71.78,Running,,0
+Kitting,KIT05,20359,553,97.36,50.14,Down,Quality Hold,13
+Kitting,KIT07,26479,169,99.37,63.05,Running,,0
+Kitting,KIT08,23134,328,98.6,53.3,Running,,0
