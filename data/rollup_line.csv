@@ -1,22 +1,22 @@
 factory,line,pass,fail,yield_pct,oee_pct,state,reason,duration_min
-Assembly,ASM01,31607,964,97.04,58.1,Down,Outside production hours,1828
-Assembly,ASM02,28253,1092,96.28,58.86,Down,Outside production hours,1828
-Assembly,ASM05,24373,480,98.07,58.59,Down,Outside production hours,1828
-Molding,MLD03,22694,528,97.73,57.89,Down,Outside production hours,1828
-Molding,MLD04,28464,431,98.51,53.91,Down,Outside production hours,1828
-Molding,MLD05,19255,1139,94.42,41.5,Down,Outside production hours,1828
-Molding,MLD06,19702,938,95.46,45.6,Down,Outside production hours,1828
-Molding,MLD07,15796,561,96.57,46.74,Down,Outside production hours,1828
-Coating,COT01,17316,544,96.95,45.09,Down,Outside production hours,1828
-Coating,COT02,27437,901,96.82,53.59,Down,Outside production hours,1828
-Coating,COT03,25156,564,97.81,52.41,Down,Outside production hours,1828
-Packaging,PKG04,23058,1452,94.08,48.04,Down,Outside production hours,1828
-Packaging,PKG05,12541,1850,87.14,30.15,Down,Outside production hours,1828
-Packaging,PKG06,19102,1654,92.03,47.4,Down,Outside production hours,1828
-Packaging,PKG07,13786,1418,90.67,35.9,Down,Outside production hours,1828
-Packaging,PKG08,19351,2194,89.82,46.51,Down,Outside production hours,1828
-Kitting,KIT03,22869,371,98.4,58.64,Down,Outside production hours,1828
-Kitting,KIT04,37470,597,98.43,70.97,Down,Outside production hours,1828
-Kitting,KIT05,22327,574,97.49,48.12,Down,Outside production hours,1828
-Kitting,KIT07,29746,213,99.29,61.97,Down,Outside production hours,1828
-Kitting,KIT08,26112,358,98.65,52.65,Down,Outside production hours,1828
+Assembly,ASM01,7279,199,97.34,71.37,Running,,0
+Assembly,ASM02,4020,160,96.17,44.66,Running,,0
+Assembly,ASM05,5736,167,97.17,59.75,Down,Blocked - Downstream,11
+Molding,MLD03,4722,74,98.46,56.22,Running,,0
+Molding,MLD04,5371,72,98.68,54.26,Running,,0
+Molding,MLD05,2271,120,94.98,26.09,Down,Quality Hold,11
+Molding,MLD06,2369,123,95.06,29.23,Down,Change Over - Line clearance,11
+Molding,MLD07,3700,154,96.0,47.44,Running,,0
+Coating,COT01,3606,128,96.57,50.08,Running,,0
+Coating,COT02,5314,172,96.86,55.36,Running,,0
+Coating,COT03,4497,111,97.59,49.97,Running,,0
+Packaging,PKG04,2931,197,93.7,48.85,Running,,0
+Packaging,PKG05,1750,258,87.15,22.43,Running,,0
+Packaging,PKG06,3891,372,91.27,41.83,Running,,0
+Packaging,PKG07,445,41,91.56,18.53,Running,,0
+Packaging,PKG08,3124,357,89.74,32.54,Running,,0
+Kitting,KIT03,4741,33,99.31,52.68,Running,,0
+Kitting,KIT04,6746,82,98.8,68.13,Running,,0
+Kitting,KIT05,2936,90,97.03,33.75,Down,Jam,1
+Kitting,KIT07,4302,32,99.26,47.8,Running,,0
+Kitting,KIT08,4885,96,98.07,52.52,Down,No Operator,20
