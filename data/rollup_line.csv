@@ -1,22 +1,22 @@
 factory,line,pass,fail,yield_pct,oee_pct,state,reason,duration_min
-Assembly,ASM01,7279,199,97.34,71.37,Running,,0
-Assembly,ASM02,4020,160,96.17,44.66,Running,,0
-Assembly,ASM05,5736,167,97.17,59.75,Down,Blocked - Downstream,11
-Molding,MLD03,4722,74,98.46,56.22,Running,,0
-Molding,MLD04,5371,72,98.68,54.26,Running,,0
-Molding,MLD05,2271,120,94.98,26.09,Down,Quality Hold,11
-Molding,MLD06,2369,123,95.06,29.23,Down,Change Over - Line clearance,11
-Molding,MLD07,3700,154,96.0,47.44,Running,,0
-Coating,COT01,3606,128,96.57,50.08,Running,,0
-Coating,COT02,5314,172,96.86,55.36,Running,,0
-Coating,COT03,4497,111,97.59,49.97,Running,,0
-Packaging,PKG04,2931,197,93.7,48.85,Running,,0
-Packaging,PKG05,1750,258,87.15,22.43,Running,,0
-Packaging,PKG06,3891,372,91.27,41.83,Running,,0
-Packaging,PKG07,445,41,91.56,18.53,Running,,0
-Packaging,PKG08,3124,357,89.74,32.54,Running,,0
-Kitting,KIT03,4741,33,99.31,52.68,Running,,0
-Kitting,KIT04,6746,82,98.8,68.13,Running,,0
-Kitting,KIT05,2936,90,97.03,33.75,Down,Jam,1
-Kitting,KIT07,4302,32,99.26,47.8,Running,,0
-Kitting,KIT08,4885,96,98.07,52.52,Down,No Operator,20
+Assembly,ASM01,22435,638,97.23,65.98,Running,,0
+Assembly,ASM02,13501,580,95.88,45.01,Running,,0
+Assembly,ASM05,15719,454,97.19,61.4,Running,,0
+Molding,MLD03,9852,209,97.92,50.27,Running,,0
+Molding,MLD04,17365,244,98.61,52.63,Down,Change Over - Line clearance,50
+Molding,MLD05,10565,649,94.21,36.43,Running,,0
+Molding,MLD06,6982,313,95.71,36.93,Down,Scheduled Downtime,124
+Molding,MLD07,10984,423,96.29,42.24,Running,,0
+Coating,COT01,11662,387,96.79,48.59,Down,Change Over - Line clearance,10
+Coating,COT02,17532,647,96.44,54.79,Down,Quality Hold,2
+Coating,COT03,15286,329,97.89,50.96,Running,,0
+Packaging,PKG04,12598,774,94.21,46.66,Running,,0
+Packaging,PKG05,7216,1051,87.29,27.75,Down,Starved - Upstream,9
+Packaging,PKG06,16355,1440,91.91,52.76,Running,,0
+Packaging,PKG07,4930,583,89.42,29.34,Down,Change Over - Line clearance,2
+Packaging,PKG08,9103,1003,90.08,35.56,Down,Scheduled Downtime,116
+Kitting,KIT03,14651,175,98.82,54.27,Down,Blocked - Downstream,10
+Kitting,KIT04,20682,289,98.62,62.67,Running,,0
+Kitting,KIT05,14169,303,97.91,48.86,Down,Starved - Upstream,18
+Kitting,KIT07,17176,307,98.24,57.25,Running,,0
+Kitting,KIT08,14630,317,97.88,47.19,Down,Change Over - Line clearance,38
