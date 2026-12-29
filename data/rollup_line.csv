@@ -1,22 +1,22 @@
 factory,line,pass,fail,yield_pct,oee_pct,state,reason,duration_min
-Assembly,ASM01,36957,1165,96.94,67.93,Down,Outside production hours,459
-Assembly,ASM02,20954,912,95.83,46.57,Down,Outside production hours,459
-Assembly,ASM05,27499,718,97.46,61.38,Down,Outside production hours,459
-Molding,MLD03,16665,361,97.88,49.6,Down,Outside production hours,459
-Molding,MLD04,29391,373,98.75,55.67,Down,Outside production hours,459
-Molding,MLD05,17082,1047,94.22,39.26,Down,Outside production hours,459
-Molding,MLD06,12882,649,95.2,39.75,Down,Outside production hours,459
-Molding,MLD07,17649,655,96.42,45.25,Down,Outside production hours,459
-Coating,COT01,18856,557,97.13,49.1,Down,Outside production hours,459
-Coating,COT02,28990,989,96.7,56.62,Down,Outside production hours,459
-Coating,COT03,22211,494,97.82,46.27,Down,Outside production hours,459
-Packaging,PKG04,15801,938,94.4,40.52,Down,Outside production hours,459
-Packaging,PKG05,10949,1620,87.11,26.32,Down,Outside production hours,459
-Packaging,PKG06,25864,2241,92.03,52.14,Down,Outside production hours,459
-Packaging,PKG07,10029,1119,89.96,32.14,Down,Outside production hours,459
-Packaging,PKG08,18279,1999,90.14,40.8,Down,Outside production hours,459
-Kitting,KIT03,26046,303,98.85,57.88,Down,Outside production hours,459
-Kitting,KIT04,30191,453,98.52,60.99,Down,Outside production hours,459
-Kitting,KIT05,22811,535,97.71,49.16,Down,Outside production hours,459
-Kitting,KIT07,29759,455,98.49,62.0,Down,Outside production hours,459
-Kitting,KIT08,25405,456,98.24,51.22,Down,Outside production hours,459
+Assembly,ASM01,3768,143,96.34,55.42,Down,Quality Hold,8
+Assembly,ASM02,3951,164,96.01,65.86,Running,,0
+Assembly,ASM05,3946,116,97.14,61.66,Running,,0
+Molding,MLD03,3492,61,98.28,62.35,Running,,0
+Molding,MLD04,2175,45,97.97,32.95,Down,Scheduled Downtime,39
+Molding,MLD05,2713,156,94.56,46.78,Running,,0
+Molding,MLD06,1495,54,96.51,55.37,Down,Scheduled Downtime,43
+Molding,MLD07,2828,102,96.52,54.39,Running,,0
+Coating,COT01,1670,70,95.98,34.79,Down,Starved - Upstream,8
+Coating,COT02,3796,112,97.13,59.31,Running,,0
+Coating,COT03,2055,65,96.93,34.24,Running,,0
+Packaging,PKG04,2924,175,94.35,48.72,Running,,0
+Packaging,PKG05,1085,175,86.11,20.87,Running,,0
+Packaging,PKG06,3966,377,91.32,63.97,Running,,0
+Packaging,PKG07,1957,207,90.43,40.77,Running,,0
+Packaging,PKG08,3106,347,89.95,48.53,Running,,0
+Kitting,KIT03,3528,35,99.02,58.8,Running,,0
+Kitting,KIT04,4149,13,99.69,62.86,Running,,0
+Kitting,KIT05,3184,80,97.55,54.89,Running,,0
+Kitting,KIT07,4271,39,99.1,71.19,Running,,0
+Kitting,KIT08,3361,68,98.02,54.2,Running,,0
