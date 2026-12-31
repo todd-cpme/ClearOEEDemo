@@ -4576,3 +4576,102 @@ ts,factory,line,level,src,message
 2026-12-31T04:51:52Z,Assembly,ASM01,info,PLC,Ramp to rate complete (3400 uph)
 2026-12-31T04:52:00Z,Coating,COT02,info,PLC,Ramp to rate complete (3200 uph)
 2026-12-31T05:54:05Z,Molding,MLD07,info,MES,"QA disposition: RELEASE - hold lifted, line restart"
+2026-12-31T11:39:18Z,Molding,MLD07,info,MES,PM work order WO-40722 scheduled - line will stop at end of current lot
+2026-12-31T11:57:28Z,Packaging,PKG08,warn,PLC,Infeed backlog high - accumulation table at 85%
+2026-12-31T11:59:42Z,Kitting,KIT03,warn,PLC,Torque limit warning - infeed screw drive
+2026-12-31T11:59:55Z,Packaging,PKG08,warn,PLC,Torque limit warning - infeed screw drive
+2026-12-31T12:01:00Z,Packaging,PKG08,error,PLC,E201 INFEED JAM - line stopped by PLC interlock
+2026-12-31T12:01:47Z,Kitting,KIT03,warn,PLC,Infeed backlog high - accumulation table at 85%
+2026-12-31T12:03:03Z,Molding,MLD06,info,MES,Hourly production: pass=2518 fail=87 yield=96.7%
+2026-12-31T12:03:14Z,Kitting,KIT03,error,PLC,E201 INFEED JAM - line stopped by PLC interlock
+2026-12-31T12:03:24Z,Molding,MLD03,warn,HMI,Operator sign-in timeout - line paused (break / shift relief)
+2026-12-31T12:04:20Z,Molding,MLD07,info,MES,Scheduled downtime started - PM work order WO-41857
+2026-12-31T12:04:20Z,Molding,MLD07,warn,PLC,LOTO applied - energy isolation verified
+2026-12-31T12:04:25Z,Packaging,PKG08,info,HMI,Alarm E201 acknowledged by operator
+2026-12-31T12:04:45Z,Packaging,PKG06,warn,PLC,Infeed backlog high - accumulation table at 85%
+2026-12-31T12:06:06Z,Coating,COT01,warn,VIS,Vision reject burst: 9 consecutive rejects - self-cleared
+2026-12-31T12:06:34Z,Kitting,KIT08,warn,PLC,Infeed conveyor low - upstream supply degraded
+2026-12-31T12:06:57Z,Kitting,KIT03,info,HMI,Alarm E201 acknowledged by operator
+2026-12-31T12:08:02Z,Assembly,ASM01,info,MES,Hourly production: pass=1697 fail=79 yield=91.4%
+2026-12-31T12:08:05Z,Kitting,KIT07,warn,PLC,Infeed conveyor low - upstream supply degraded
+2026-12-31T12:08:17Z,Kitting,KIT08,error,PLC,E310 STARVED - no product at infeed photo-eye for 60s
+2026-12-31T12:10:06Z,Packaging,PKG06,warn,PLC,Torque limit warning - infeed screw drive
+2026-12-31T12:10:47Z,Kitting,KIT07,error,PLC,E310 STARVED - no product at infeed photo-eye for 60s
+2026-12-31T12:11:07Z,Packaging,PKG06,error,PLC,E201 INFEED JAM - line stopped by PLC interlock
+2026-12-31T12:11:48Z,Assembly,ASM02,warn,VIS,Vision reject rate high: rolling 15 min at 4.9% (limit 3.0%)
+2026-12-31T12:12:11Z,Kitting,KIT08,info,HMI,Alarm E310 acknowledged by operator
+2026-12-31T12:13:56Z,Packaging,PKG06,info,HMI,Alarm E201 acknowledged by operator
+2026-12-31T12:14:05Z,Kitting,KIT07,info,HMI,Alarm E310 acknowledged by operator
+2026-12-31T12:14:27Z,Assembly,ASM01,warn,HMI,Operator sign-in timeout - line paused (break / shift relief)
+2026-12-31T12:15:49Z,Molding,MLD05,info,MES,Hourly production: pass=2331 fail=297 yield=91.4%
+2026-12-31T12:17:29Z,Assembly,ASM02,warn,VIS,Camera 2 calibration drift detected - contrast margin low
+2026-12-31T12:19:17Z,Packaging,PKG08,info,HMI,Jam cleared - guards closed
+2026-12-31T12:21:25Z,Assembly,ASM02,error,MES,QUALITY HOLD - lot paused pending QA disposition
+2026-12-31T12:23:08Z,Kitting,KIT03,info,HMI,Jam cleared - guards closed
+2026-12-31T12:23:51Z,Packaging,PKG08,info,PLC,Fault reset - line restart
+2026-12-31T12:24:45Z,Packaging,PKG07,warn,PLC,Infeed conveyor low - upstream supply degraded
+2026-12-31T12:25:15Z,Packaging,PKG04,info,MES,Hourly production: pass=1995 fail=262 yield=96.7%
+2026-12-31T12:25:51Z,Packaging,PKG08,info,PLC,Ramp to rate complete (3200 uph)
+2026-12-31T12:26:11Z,Packaging,PKG06,info,HMI,Jam cleared - guards closed
+2026-12-31T12:27:18Z,Kitting,KIT07,info,PLC,Product present at infeed - auto restart
+2026-12-31T12:27:27Z,Packaging,PKG07,warn,PLC,Servo temperature high warning - capper axis (78 C)
+2026-12-31T12:27:41Z,Packaging,PKG07,error,PLC,E310 STARVED - no product at infeed photo-eye for 60s
+2026-12-31T12:27:50Z,Kitting,KIT08,info,PLC,Product present at infeed - auto restart
+2026-12-31T12:28:06Z,Kitting,KIT03,info,PLC,Fault reset - line restart
+2026-12-31T12:29:27Z,Coating,COT03,warn,PLC,Infeed backlog high - accumulation table at 85%
+2026-12-31T12:29:57Z,Packaging,PKG06,info,PLC,Fault reset - line restart
+2026-12-31T12:30:06Z,Kitting,KIT03,info,PLC,Ramp to rate complete (3000 uph)
+2026-12-31T12:30:41Z,Coating,COT01,info,MES,Hourly production: pass=2302 fail=117 yield=91.1%
+2026-12-31T12:31:30Z,Packaging,PKG07,info,HMI,Alarm E310 acknowledged by operator
+2026-12-31T12:31:33Z,Assembly,ASM01,info,HMI,Operator J.Alvarez signed in - line restart
+2026-12-31T12:31:57Z,Packaging,PKG06,info,PLC,Ramp to rate complete (3100 uph)
+2026-12-31T12:32:12Z,Coating,COT03,info,MES,Hourly production: pass=2408 fail=285 yield=91.2%
+2026-12-31T12:32:30Z,Coating,COT03,warn,PLC,Torque limit warning - infeed screw drive
+2026-12-31T12:32:36Z,Molding,MLD04,info,MES,Hourly production: pass=2464 fail=139 yield=89.2%
+2026-12-31T12:33:12Z,Molding,MLD03,info,HMI,Operator T.Nguyen signed in - line restart
+2026-12-31T12:33:17Z,Molding,MLD06,warn,VIS,Vision reject burst: 4 consecutive rejects - self-cleared
+2026-12-31T12:33:41Z,Assembly,ASM02,info,MES,QA sampling in progress - 32 pc AQL pull
+2026-12-31T12:35:04Z,Kitting,KIT08,warn,VIS,Vision reject burst: 11 consecutive rejects - self-cleared
+2026-12-31T12:35:28Z,Coating,COT03,error,PLC,E201 INFEED JAM - line stopped by PLC interlock
+2026-12-31T12:36:39Z,Coating,COT03,info,HMI,Alarm E201 acknowledged by operator
+2026-12-31T12:38:15Z,Kitting,KIT08,info,MES,Hourly production: pass=1782 fail=237 yield=89.5%
+2026-12-31T12:39:10Z,Kitting,KIT08,info,MES,PM work order WO-45783 scheduled - line will stop at end of current lot
+2026-12-31T12:39:29Z,Coating,COT02,info,MES,Hourly production: pass=1975 fail=37 yield=96.1%
+2026-12-31T12:39:48Z,Packaging,PKG08,warn,VIS,Vision reject burst: 6 consecutive rejects - self-cleared
+2026-12-31T12:39:49Z,Molding,MLD05,warn,PLC,Infeed conveyor low - upstream supply degraded
+2026-12-31T12:41:43Z,Coating,COT03,info,HMI,Jam cleared - guards closed
+2026-12-31T12:43:16Z,Coating,COT03,info,PLC,Fault reset - line restart
+2026-12-31T12:44:17Z,Assembly,ASM01,warn,VIS,Vision reject burst: 11 consecutive rejects - self-cleared
+2026-12-31T12:44:43Z,Molding,MLD05,error,PLC,E310 STARVED - no product at infeed photo-eye for 60s
+2026-12-31T12:45:16Z,Coating,COT03,info,PLC,Ramp to rate complete (3000 uph)
+2026-12-31T12:45:57Z,Assembly,ASM02,info,MES,"QA disposition: RELEASE - hold lifted, line restart"
+2026-12-31T12:46:50Z,Packaging,PKG07,info,PLC,Product present at infeed - auto restart
+2026-12-31T12:47:42Z,Molding,MLD05,info,HMI,Alarm E310 acknowledged by operator
+2026-12-31T12:50:46Z,Kitting,KIT07,info,MES,Hourly production: pass=2810 fail=233 yield=94.0%
+2026-12-31T12:51:28Z,Kitting,KIT03,warn,VIS,Vision reject burst: 9 consecutive rejects - self-cleared
+2026-12-31T12:52:43Z,Molding,MLD04,info,MES,Recipe change queued: SKU-1042 -> SKU-2311
+2026-12-31T12:56:33Z,Molding,MLD03,info,MES,Operator R.Patel signed in at station 1
+2026-12-31T12:57:05Z,Molding,MLD03,warn,PLC,Infeed backlog high - accumulation table at 85%
+2026-12-31T12:57:37Z,Kitting,KIT08,info,MES,Scheduled downtime started - PM work order WO-45749
+2026-12-31T12:57:37Z,Kitting,KIT08,warn,PLC,LOTO applied - energy isolation verified
+2026-12-31T12:58:08Z,Molding,MLD03,warn,PLC,Torque limit warning - infeed screw drive
+2026-12-31T12:58:11Z,Coating,COT02,info,MES,Operator J.Alvarez signed in at station 1
+2026-12-31T12:59:13Z,Molding,MLD03,error,PLC,E201 INFEED JAM - line stopped by PLC interlock
+2026-12-31T12:59:35Z,Molding,MLD05,info,PLC,Product present at infeed - auto restart
+2026-12-31T13:00:06Z,Kitting,KIT03,info,MES,Hourly production: pass=1720 fail=86 yield=97.6%
+2026-12-31T13:00:49Z,Packaging,PKG06,info,MES,Hourly production: pass=3399 fail=172 yield=92.3%
+2026-12-31T13:01:47Z,Packaging,PKG04,warn,PLC,Infeed backlog high - accumulation table at 85%
+2026-12-31T13:01:55Z,Molding,MLD03,info,HMI,Alarm E201 acknowledged by operator
+2026-12-31T13:01:59Z,Molding,MLD04,info,MES,Hourly production: pass=2409 fail=102 yield=98.8%
+2026-12-31T13:03:01Z,Packaging,PKG04,info,MES,Hourly production: pass=2308 fail=220 yield=89.2%
+2026-12-31T13:03:24Z,Packaging,PKG04,warn,PLC,Torque limit warning - infeed screw drive
+2026-12-31T13:04:54Z,Molding,MLD07,info,MES,PM task complete: lubrication / inspection checklist
+2026-12-31T13:06:01Z,Packaging,PKG04,error,PLC,E201 INFEED JAM - line stopped by PLC interlock
+2026-12-31T13:06:27Z,Molding,MLD04,info,MES,Change over started - line clearance in progress
+2026-12-31T13:06:27Z,Molding,MLD04,info,PLC,Guard door opened - operator station 1
+2026-12-31T13:06:39Z,Packaging,PKG07,warn,VIS,Vision reject burst: 9 consecutive rejects - self-cleared
+2026-12-31T13:06:50Z,Molding,MLD06,info,MES,Hourly production: pass=2981 fail=142 yield=89.6%
+2026-12-31T13:07:55Z,Packaging,PKG04,info,HMI,Alarm E201 acknowledged by operator
+2026-12-31T13:10:13Z,Assembly,ASM01,info,MES,Hourly production: pass=2132 fail=288 yield=90.8%
+2026-12-31T13:13:38Z,Molding,MLD03,info,HMI,Jam cleared - guards closed
+2026-12-31T13:15:56Z,Coating,COT03,warn,VIS,Vision reject burst: 8 consecutive rejects - self-cleared
