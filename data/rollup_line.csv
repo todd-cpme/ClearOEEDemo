@@ -1,22 +1,22 @@
 factory,line,pass,fail,yield_pct,oee_pct,state,reason,duration_min
-Assembly,ASM01,1610,51,96.93,47.34,Running,,0
-Assembly,ASM02,2031,80,96.21,67.7,Running,,0
-Assembly,ASM05,2122,56,97.43,66.32,Running,,0
-Molding,MLD03,0,0,0.0,0.0,Down,Scheduled Downtime,53
-Molding,MLD04,1809,44,97.63,54.83,Running,,0
-Molding,MLD05,916,59,93.95,31.58,Running,,0
-Molding,MLD06,1311,50,96.33,48.56,Running,,0
-Molding,MLD07,1386,39,97.26,53.31,Running,,0
-Coating,COT01,1149,41,96.55,47.86,Running,,0
-Coating,COT02,1515,60,96.19,47.33,Running,,0
-Coating,COT03,1554,34,97.86,51.8,Running,,0
-Packaging,PKG04,1413,90,94.01,47.09,Running,,0
-Packaging,PKG05,1129,173,86.71,43.4,Running,,0
-Packaging,PKG06,1864,140,93.01,60.13,Down,Jam,4
-Packaging,PKG07,945,89,91.39,39.39,Running,,0
-Packaging,PKG08,1452,182,88.86,45.37,Running,,0
-Kitting,KIT03,1559,18,98.86,51.97,Running,,0
-Kitting,KIT04,639,8,98.76,19.35,Down,Scheduled Downtime,7
-Kitting,KIT05,1595,54,96.73,54.98,Running,,0
-Kitting,KIT07,2254,15,99.34,75.13,Running,,0
-Kitting,KIT08,1402,34,97.63,45.22,Running,,0
+Assembly,ASM01,6317,246,96.25,61.93,Down,No Operator,6
+Assembly,ASM02,4990,192,96.29,55.44,Down,Quality Hold,14
+Assembly,ASM05,5341,135,97.53,55.64,Down,Jam,0
+Molding,MLD03,246,8,96.85,8.79,Down,Scheduled Downtime,170
+Molding,MLD04,4456,50,98.89,67.52,Down,Scheduled Downtime,23
+Molding,MLD05,3834,214,94.71,44.07,Running,,0
+Molding,MLD06,2332,100,95.89,28.79,Down,Scheduled Downtime,70
+Molding,MLD07,3692,125,96.73,47.34,Running,,0
+Coating,COT01,2899,109,96.38,40.25,Running,,0
+Coating,COT02,4860,156,96.89,50.63,Running,,0
+Coating,COT03,4243,120,97.25,47.15,Down,E-Stop,4
+Packaging,PKG04,4218,266,94.07,46.87,Running,,0
+Packaging,PKG05,3364,517,86.68,43.12,Running,,0
+Packaging,PKG06,4204,331,92.7,45.21,Down,Change Over - Line clearance,11
+Packaging,PKG07,2557,264,90.64,35.52,Running,,0
+Packaging,PKG08,4720,524,90.01,49.16,Down,Change Over - Line clearance,20
+Kitting,KIT03,6010,101,98.35,66.78,Running,,0
+Kitting,KIT04,938,9,99.05,14.2,Down,Scheduled Downtime,123
+Kitting,KIT05,3455,105,97.05,39.71,Running,,0
+Kitting,KIT07,6100,28,99.54,67.77,Running,,0
+Kitting,KIT08,4458,76,98.32,47.93,Running,,0
